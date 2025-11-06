@@ -1,6 +1,5 @@
 package com.example.meteo.service;
 
-import com.example.meteo.controller.CityController;
 import com.example.meteo.entity.City;
 import com.example.meteo.repository.CityRepository;
 import org.springframework.beans.factory.annotation.Autowired;
@@ -14,15 +13,17 @@ import org.slf4j.LoggerFactory;
 @Service
 public class CityService {
 
-    private static final Logger log = LoggerFactory.getLogger(CityController.class);
+    private static final Logger log = LoggerFactory.getLogger(CityService.class);
 
     private final CityRepository cityRepository;
 
     @Autowired
+    
     public CityService(CityRepository cityRepository) {
         log.info("CityService");
         this.cityRepository = cityRepository;
     }
+
 
     public List<City> getAllCities() {
         log.info("getAllCities");

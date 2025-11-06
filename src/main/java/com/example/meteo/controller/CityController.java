@@ -2,14 +2,11 @@ package com.example.meteo.controller;
 
 import com.example.meteo.entity.City;
 import com.example.meteo.service.CityService;
-import io.swagger.v3.oas.annotations.Hidden;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.web.bind.annotation.*;
 
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
-import org.springframework.stereotype.Service;
-
 import java.util.List;
 
 @RestController
@@ -26,7 +23,7 @@ public class CityController {
         this.cityService = cityService;
     }
 
-    @GetMapping
+    @GetMapping 
     public List<City> getAllCities() {
         log.info("Getting all City List");
         return cityService.getAllCities();
