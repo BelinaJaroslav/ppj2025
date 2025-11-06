@@ -157,7 +157,7 @@ class MeasurementControllerTest {
 
         // Then
         assertNotNull(response);
-        assertEquals(200, response.getStatusCodeValue());
+        assertEquals(200, response.getStatusCode().value());
         assertEquals(mockAggregates, response.getBody());
         verify(aggregationService, times(1)).getCityAggregates(cityId);
     }
